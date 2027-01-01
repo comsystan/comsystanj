@@ -8,7 +8,7 @@
  * 
  * This file is part of ComsystanJ software, hereinafter referred to as "this program".
  * %%
- * Copyright (C) 2024 - 2026 Comsystan Software
+ * Copyright (C) 2024 - 2027 Comsystan Software
  * %%
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as
@@ -88,8 +88,15 @@ import at.csa.csaj.commons.CsajContainer_ProcessMethod;
 
 
 /**
- * A {@link ContextCommand} plugin computing <a 3D to 1D scan </a>
+ * A {@link ContextCommand} plugin computing <a 2D to 1D scan </a>
  * of an image.
+ * 
+ * See also
+ * Grela J, Drogosz Z, Janarek J, Ochab JK, Cifre I, Gudowska-Nowak E, et al.
+ * Using space-filling curves and fractals to reveal spatial and temporal patterns in neuroimaging data.
+ * J Neural Eng. Januar 2025;22(1):016016.
+ * doi:10.1088/1741-2552/ada705
+ *
  */
 @Plugin(type = ContextCommand.class,
 		headless = true,
